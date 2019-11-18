@@ -1,3 +1,7 @@
+**Workshop introduktion**
+
+[PowerPoint](https://e-learn.sdu.dk/bbcswebdav/pid-5738582-dt-content-rid-10330556_2/courses/T510024101-1-E19/Workshop%20-%20Introduktion.pdf)
+
 **Casebeskrivelse**
 
 Moderne bygninger er for en stor dels vedkommende udstyret med sensorer, der
